@@ -28,7 +28,7 @@ The project is organized into the following main folders:
 
 ### Backend
 The backend is built using Node.js and Express, and it includes:
-- **Dependencies**: `bcrypt`, `cloudinary`, `cookie-parser`, `cors`, `dotenv`, `express`, `express-fileupload`, `jsonwebtoken`, `mongoose`, `validator`.
+- **Dependencies**: `bcrypt`,`cors`, `dotenv`, `express`, `jsonwebtoken`, `mongoose`.
 - **Features**: Error handling, input validation, token generation, and user schemas.
 
 ### Frontend - Admin
